@@ -216,8 +216,8 @@ importers:
         specifier: ^8.0.2
         version: 8.0.2
       primevue:
-        specifier: ^5.0.5
-        version: 5.0.5(vue@3.5.46(typescript@6.0.3))
+        specifier: ^5.0.6
+        version: 5.0.6(vue@3.5.46(typescript@6.0.3))
       socket.io-client:
         specifier: ^4.8.4
         version: 4.8.4
@@ -1195,13 +1195,15 @@ packages:
     resolution: {integrity: sha512-UyFtnzxHfG7UqbOqUsjMXpe96h36eDre9Iw+zkZuJHsplHdoXNWgovDkoGZNxw4V5ZUHP1Y3pIu0kJw0OhmT0g==}
     engines: {node: '>=12.11.0'}
 
-  '@primevue/core@5.0.5':
-    resolution: {integrity: sha512-zYHdENpY/5uEEkKiGs8iCgnIRJLI0cjwxwrm1Wp+/KunGAorRnp4RBwyQI07idqQe/W1JiGbmnG3UsCNmsJ1cg==}
+  '@primevue/core@5.0.6':
+    resolution: {integrity: sha512-Q1OAyANlbd3/CVufEsrAySUa6DrD5xELkc/eqdQP0i+HmSngmW7Tx0qjtbQ23dGJLRf3VVbso3Dm5/P60b8koQ==}
     peerDependencies:
       vue: ^3.5.0
 
-  '@primevue/icons@5.0.5':
-    resolution: {integrity: sha512-gL94WMebzaQYlLLAePTXKrVClAC8gyL88IM7M+8Tpim0jsM9ec2QRGgAEgvCRASphk9QkESXke86qrzVXH7/+g==}
+  '@primevue/icons@5.0.6':
+    resolution: {integrity: sha512-wZ+dDLGcwdVQtEQrRUaAnXzbgl8tcIhR4afGrHU6VipZSNbTtZ91PySnWEzgDsyaet5mY2oUoq1djh0k4Afr/w==}
+    peerDependencies:
+      vue: ^3.5.0
 
   '@primevue/themes@4.5.4':
     resolution: {integrity: sha512-rUFZxMHLanTZdvZq4zgZPk+KRBZ3s7fE3bBK32OrZBkHQhEJmkJ7Ftd4w4QFlXyz1B7c+k5invZiOOCjwHXg9Q==}
@@ -4125,8 +4127,10 @@ packages:
   primeicons@8.0.2:
     resolution: {integrity: sha512-o3UQey3nXMEQRAudVYZZWswz6mmnWpPnksYb7wIu4rEEVfdS3pLnxnmSJx5gKBRMer1MxnhJZG5QRDxVVJFNkA==}
 
-  primevue@5.0.5:
-    resolution: {integrity: sha512-OtWnnk6oREilTVJjaiHtFiqjL+VBn4kWem1CEr3uRhLv8bnTo4F8eMX2jScVHZxcdBPy8ZkEH76QB3rvd/cRSg==}
+  primevue@5.0.6:
+    resolution: {integrity: sha512-mgbHF2Ca/N5pDyX53W4HUqbLv2EpCBWu9/cMhIdujiCpROHaFwWHx5yojqxtXRGQXbyii6HBXwhCXKlW/QRWnA==}
+    peerDependencies:
+      vue: ^3.5.0
 
   process-nextick-args@2.0.1:
     resolution: {integrity: sha512-3ouUOpQhtgrbOa17J7+uxOTpITYWaGP7/AhoR3+A+/1e9skrzelGi/dXzEYyvbxubEF6Wn2ypscTKiKJFFn1ag==}
@@ -6136,19 +6140,18 @@ snapshots:
 
   '@primeuix/utils@0.8.3': {}
 
-  '@primevue/core@5.0.5(vue@3.5.46(typescript@6.0.3))':
+  '@primevue/core@5.0.6(vue@3.5.46(typescript@6.0.3))':
     dependencies:
       '@primeui/license-manager': 1.0.0
       '@primeuix/styled': 1.2.0
       '@primeuix/utils': 0.8.3
       vue: 3.5.46(typescript@6.0.3)
 
-  '@primevue/icons@5.0.5(vue@3.5.46(typescript@6.0.3))':
+  '@primevue/icons@5.0.6(vue@3.5.46(typescript@6.0.3))':
     dependencies:
       '@primeuix/utils': 0.8.3
-      '@primevue/core': 5.0.5(vue@3.5.46(typescript@6.0.3))
-    transitivePeerDependencies:
-      - vue
+      '@primevue/core': 5.0.6(vue@3.5.46(typescript@6.0.3))
+      vue: 3.5.46(typescript@6.0.3)
 
   '@primevue/themes@4.5.4':
     dependencies:
@@ -9114,7 +9117,7 @@ snapshots:
 
   primeicons@8.0.2: {}
 
-  primevue@5.0.5(vue@3.5.46(typescript@6.0.3)):
+  primevue@5.0.6(vue@3.5.46(typescript@6.0.3)):
     dependencies:
       '@primeicons/vue': 8.0.0(vue@3.5.46(typescript@6.0.3))
       '@primeui/license-manager': 1.0.0
@@ -9122,10 +9125,9 @@ snapshots:
       '@primeuix/styled': 1.2.0
       '@primeuix/styles': 3.1.1
       '@primeuix/utils': 0.8.3
-      '@primevue/core': 5.0.5(vue@3.5.46(typescript@6.0.3))
-      '@primevue/icons': 5.0.5(vue@3.5.46(typescript@6.0.3))
-    transitivePeerDependencies:
-      - vue
+      '@primevue/core': 5.0.6(vue@3.5.46(typescript@6.0.3))
+      '@primevue/icons': 5.0.6(vue@3.5.46(typescript@6.0.3))
+      vue: 3.5.46(typescript@6.0.3)
 
   process-nextick-args@2.0.1: {}
 
