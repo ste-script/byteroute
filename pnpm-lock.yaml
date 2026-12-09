@@ -198,8 +198,8 @@ importers:
         specifier: ^4.5.4
         version: 4.5.4
       '@tanstack/vue-query':
-        specifier: ^5.108.4
-        version: 5.108.4(vue@3.5.47(typescript@6.0.3))
+        specifier: ^5.108.5
+        version: 5.108.7(vue@3.5.47(typescript@6.0.3))
       axios:
         specifier: ^1.22.0
         version: 1.22.0
@@ -1439,11 +1439,11 @@ packages:
     resolution: {integrity: sha512-aPkUQctDzpXLSWhlx7jUDi3mInsI18xcnrK1hvIyIa88ab1ax88cACr7xU+BKMCGB4NZYNwh4SoNSEbv3RY2NA==}
     engines: {node: '>=20'}
 
-  '@tanstack/query-core@5.108.4':
-    resolution: {integrity: sha512-2Ks5dlLWz4eXJrthOyG0qW3SLt3xx0RrQmAmN0rnmogiaaOYuWiAe6HAm9KE2b2v8nig+vraNz8fsfZ6fF6zFg==}
+  '@tanstack/query-core@5.108.7':
+    resolution: {integrity: sha512-xtKF9iDnfshAv9PCytGLAjt7CmZASPhDLa+7CacrrvvAo4ZEMyIlYxM0hcXHsWjoMzbLuPlqcgungQibpaDsyA==}
 
-  '@tanstack/vue-query@5.108.4':
-    resolution: {integrity: sha512-yvvIjGz3g8vxN+CCBFS7HC6o+RtIsMtgTQFbXsxxeNjOro219CT+55peW6APpGlkxU9FZGIVy6KuNgWlL7agnQ==}
+  '@tanstack/vue-query@5.108.7':
+    resolution: {integrity: sha512-5rqKPeullGYAz4K/tqDDFvvZz3pSVGvk84G+c+cgAZ5zsaqZC98vuJ0pN4+klqxF3bJ1qHmBve2FpiPOM+ZChw==}
     peerDependencies:
       '@vue/composition-api': ^1.1.2
       vue: ^2.6.0 || ^3.3.0
@@ -6440,12 +6440,12 @@ snapshots:
     dependencies:
       remove-accents: 0.5.0
 
-  '@tanstack/query-core@5.108.4': {}
+  '@tanstack/query-core@5.108.7': {}
 
-  '@tanstack/vue-query@5.108.4(vue@3.5.47(typescript@6.0.3))':
+  '@tanstack/vue-query@5.108.7(vue@3.5.47(typescript@6.0.3))':
     dependencies:
       '@tanstack/match-sorter-utils': 9.1.2
-      '@tanstack/query-core': 5.108.4
+      '@tanstack/query-core': 5.108.7
       '@vue/devtools-api': 6.6.4
       vue: 3.5.47(typescript@6.0.3)
       vue-demi: 0.14.10(vue@3.5.47(typescript@6.0.3))
