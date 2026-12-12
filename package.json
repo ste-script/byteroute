@@ -37,7 +37,7 @@
     "prettier": "^3.10.2",
     "semantic-release": "^26.0.2",
     "turbo": "^2.11.14",
-    "typescript": "6.0.3"
+    "typescript": "7.0.2"
   },
   "engines": {
     "node": ">=26.14.0"
