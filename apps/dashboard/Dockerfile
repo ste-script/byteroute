@@ -1,6 +1,6 @@
 # syntax=docker/dockerfile:1.29
 
-FROM node:26.14.0-alpine AS base
+FROM node:26.15.0-alpine AS base
 WORKDIR /app
 
 ENV PNPM_HOME="/pnpm"
