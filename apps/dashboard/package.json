@@ -59,6 +59,6 @@
     "vue-echarts": "^8.4.0",
     "vue-router": "^5.7.2",
     "vue-virtual-scroller": "^3.0.5",
-    "vue-tsc": "^3.4.2"
+    "vue-tsc": "^3.4.3"
   }
 }
