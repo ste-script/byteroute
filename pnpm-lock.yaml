@@ -36,7 +36,7 @@ importers:
         specifier: ^15.0.1
         version: 15.0.1(@semantic-release/core@1.0.0)
       conventional-changelog-conventionalcommits:
-        specifier: ^10.4.2
+        specifier: ^10.4.3
         version: 10.4.3
       husky:
         specifier: ^9.1.7
@@ -515,10 +515,6 @@ packages:
         optional: true
       conventional-commits-parser:
         optional: true
-
-  '@conventional-changelog/template@1.4.0':
-    resolution: {integrity: sha512-aalGyl7dbB5PArRebDIX43ZvBlXrYm9uWzGJ26t+4SzJVPsOuvfILGGbw5X4yX7i50YEmJ8zvbiWnqH/AAnZqg==}
-    engines: {node: '>=22'}
 
   '@conventional-changelog/template@1.4.2':
     resolution: {integrity: sha512-yi7WlxTPq/SzXDCAKAo5IaaacwUh7qiWyosGKbnBrSUIs3gh/ygQ4kV1AQ7OoVDQBF9qmwGxpfvyEosws9abKQ==}
@@ -5295,8 +5291,6 @@ snapshots:
     optionalDependencies:
       conventional-commits-filter: 6.0.1
 
-  '@conventional-changelog/template@1.4.0': {}
-
   '@conventional-changelog/template@1.4.2': {}
 
   '@cucumber/ci-environment@15.0.0': {}
@@ -7288,7 +7282,7 @@ snapshots:
 
   conventional-changelog-angular@9.2.0:
     dependencies:
-      '@conventional-changelog/template': 1.4.0
+      '@conventional-changelog/template': 1.4.2
 
   conventional-changelog-conventionalcommits@10.4.3:
     dependencies:
@@ -7296,7 +7290,7 @@ snapshots:
 
   conventional-changelog-writer@9.3.0:
     dependencies:
-      '@conventional-changelog/template': 1.4.0
+      '@conventional-changelog/template': 1.4.2
       '@simple-libs/stream-utils': 2.0.0
       argue-cli: 3.2.1
       conventional-commits-filter: 6.0.1
