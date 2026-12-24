@@ -53,7 +53,7 @@
     "playwright": "^1.66.1",
     "sass": "^2.2.0",
     "typescript": "6.0.3",
-    "vite": "^8.4.4",
+    "vite": "^8.4.5",
     "vitest": "^5.1.2",
     "vue": "^3.5.48",
     "vue-echarts": "^8.4.0",
