@@ -134,7 +134,7 @@ importers:
         version: 5.1.2(@vitest/browser@5.1.2)(vitest@5.1.2)
       c8:
         specifier: ^12.0.0
-        version: 12.0.0(monocart-coverage-reports@3.3.2)
+        version: 12.0.0(monocart-coverage-reports@3.3.3)
       eslint:
         specifier: ^10.17.0
         version: 10.17.0(jiti@2.6.1)
@@ -154,8 +154,8 @@ importers:
         specifier: ^3.2.0
         version: 3.2.0
       monocart-coverage-reports:
-        specifier: ^3.3.2
-        version: 3.3.2
+        specifier: ^3.3.3
+        version: 3.3.3
       supertest:
         specifier: ^7.3.2
         version: 7.3.2
@@ -1876,21 +1876,8 @@ packages:
     peerDependencies:
       acorn: ^6.0.0 || ^7.0.0 || ^8.0.0
 
-  acorn-loose@8.5.2:
-    resolution: {integrity: sha512-PPvV6g8UGMGgjrMu+n/f9E/tCSkNQ2Y97eFvuVdJfG11+xdIeDcLyNdC8SHcrHbRqkfwLASdplyR6B6sKM1U4A==}
-    engines: {node: '>=0.4.0'}
-
-  acorn-walk@8.3.5:
-    resolution: {integrity: sha512-HEHNfbars9v4pgpW6SO1KSPkfoS0xVOM/9UzkJltjlsHZmJasxg8aXkuZa7SMf8vKGIBhpUsPluQSqhJFCqebw==}
-    engines: {node: '>=0.4.0'}
-
   acorn@8.19.0:
     resolution: {integrity: sha512-oJlA3XiRm7Cyk6qFD2Jn8ak9B7jSy0qy00ADO3+8dpT0LSjFihQYv4C02LFCSYJV3Q37xYwwRy5m+IpIiUzqWw==}
-    engines: {node: '>=0.4.0'}
-    hasBin: true
-
-  acorn@8.19.2:
-    resolution: {integrity: sha512-UlXz1bm+5jr58+6wbIbp2doUeFW8j+aQzLQjdP5o3jymYJ4GzQcYgqEKrMXG+4GSaQ3UB6pF6TmtxQwLmLq6gA==}
     engines: {node: '>=0.4.0'}
     hasBin: true
 
@@ -3474,8 +3461,8 @@ packages:
     resolution: {integrity: sha512-B4blGFkFL1s0G24URuMvx0qTlx+gRVLmfO7WcSz8NcmW/XHEJ3G69capdyW1iRsGKiycp1tkwKHnxHbnwjwmPw==}
     engines: {node: '>=20.19.0'}
 
-  monocart-coverage-reports@3.3.2:
-    resolution: {integrity: sha512-+D0tZeFzinqPWBArKfyJNUtpNvXfMw6EVn0Qb+zPG20MXM+yP+weeuXgK64Gb/tFtv8b8aDfOLbA4Rbmv53bHA==}
+  monocart-coverage-reports@3.3.3:
+    resolution: {integrity: sha512-fDmZnYs/Z7o7vkTf+SAD0v++gpHRpm6KiFrTkjBD+Otn7AESliefJit6qY4d0j+3HQgY/GCkPvp7l49qskPrkw==}
     engines: {node: '>=22.18.0'}
     hasBin: true
 
@@ -4332,6 +4319,10 @@ packages:
     resolution: {integrity: sha512-GCvB3aoys96IuDFBMcTB46JOR6mdMtAToqwiW8JlWhsoh1mhHi/xn9ss/Dg7N555GiJyEt2qzoG/NHCwM6h1EA==}
     engines: {node: '>=18'}
 
+  tinyexec@1.6.0:
+    resolution: {integrity: sha512-0NVlXz0MHQ2c6UkCEgasj3w0M8hMj3KBF1Gy35yH0yJtOowfcoRj3pei9jZYJz5a4Z4MMLL/S7/5d2Tg0fX4Cw==}
+    engines: {node: '>=18'}
+
   tinyglobby@0.2.17:
     resolution: {integrity: sha512-wXR/dYpcqKmfWpEdZjiKJOwCNFndD0DMnrW/cYjVGttEkBfVgcLFHoNrlj47mjOVic9yyNu65alsgF4NQyTa2g==}
     engines: {node: '>=12.0.0'}
@@ -4800,18 +4791,6 @@ packages:
 
   ws@8.22.0:
     resolution: {integrity: sha512-Ydggc987+RO0AnWtZ/7Wq9FtNvcrL1b/RO0ud9mWjUPgDrsAAwQSF51sm2hm1XofbU/4jkpGEsLFsZZxU+1DOg==}
-    engines: {node: '>=10.0.0'}
-    peerDependencies:
-      bufferutil: ^4.0.1
-      utf-8-validate: '>=5.0.2'
-    peerDependenciesMeta:
-      bufferutil:
-        optional: true
-      utf-8-validate:
-        optional: true
-
-  ws@8.23.0:
-    resolution: {integrity: sha512-wCkmX8QMOrKjgO8HW2WyDbTSGeqkocxgDzS9iR79rEAexty6/2qzilx3Ag8Tqf9ykop3irLKle0MtVn5qjVnoQ==}
     engines: {node: '>=10.0.0'}
     peerDependencies:
       bufferutil: ^4.0.1
@@ -6520,7 +6499,7 @@ snapshots:
       sirv: 3.0.2
       tinyrainbow: 3.2.0
       vitest: 5.1.2(@types/node@26.6.12)(@vitest/browser-playwright@5.1.2)(@vitest/coverage-v8@5.1.2)(@vitest/ui@5.1.2)(happy-dom@21.0.4)(vite@8.4.6(@types/node@26.6.12)(esbuild@0.28.0)(jiti@2.6.1)(sass@1.109.0)(tsx@4.23.16)(yaml@2.9.1))
-      ws: 8.23.0
+      ws: 8.23.4
     transitivePeerDependencies:
       - bufferutil
       - msw
@@ -6539,7 +6518,7 @@ snapshots:
       sirv: 3.0.2
       tinyrainbow: 3.2.0
       vitest: 5.1.2(@types/node@26.6.12)(@vitest/browser-playwright@5.1.2)(@vitest/coverage-v8@5.1.2)(@vitest/ui@5.1.2)(happy-dom@21.0.4)(vite@8.4.6(@types/node@26.6.12)(esbuild@0.28.0)(jiti@2.6.1)(sass@2.3.0)(tsx@4.23.16)(yaml@2.9.1))
-      ws: 8.23.0
+      ws: 8.23.4
     transitivePeerDependencies:
       - bufferutil
       - msw
@@ -6761,17 +6740,7 @@ snapshots:
     dependencies:
       acorn: 8.19.0
 
-  acorn-loose@8.5.2:
-    dependencies:
-      acorn: 8.19.2
-
-  acorn-walk@8.3.5:
-    dependencies:
-      acorn: 8.19.2
-
   acorn@8.19.0: {}
-
-  acorn@8.19.2: {}
 
   agent-base@6.0.2:
     dependencies:
@@ -6951,7 +6920,7 @@ snapshots:
 
   bytes@3.1.2: {}
 
-  c8@12.0.0(monocart-coverage-reports@3.3.2):
+  c8@12.0.0(monocart-coverage-reports@3.3.3):
     dependencies:
       '@bcoe/v8-coverage': 1.0.2
       '@istanbuljs/schema': 0.1.3
@@ -6965,7 +6934,7 @@ snapshots:
       yargs: 18.0.0
       yargs-parser: 21.1.1
     optionalDependencies:
-      monocart-coverage-reports: 3.3.2
+      monocart-coverage-reports: 3.3.3
 
   cacheable@2.5.0:
     dependencies:
@@ -8356,23 +8325,17 @@ snapshots:
       - snappy
       - socks
 
-  monocart-coverage-reports@3.3.2:
+  monocart-coverage-reports@3.3.3:
     dependencies:
       '@jridgewell/sourcemap-codec': 1.6.0
-      acorn: 8.19.2
-      acorn-loose: 8.5.2
-      acorn-walk: 8.3.5
       commander: 15.1.0
       console-grid: 2.2.4
       convert-source-map: 2.0.0
       eight-colors: 1.3.3
-      execa: 10.2.1
-      istanbul-lib-coverage: 3.2.2
-      istanbul-lib-report: 3.0.1
-      istanbul-reports: 3.2.0
       lz-utils: 2.1.1
       monocart-locator: 2.0.0
       node-stream-zip: 1.17.0
+      tinyexec: 1.6.0
       ws: 8.23.4
       yazl: 3.3.1
     transitivePeerDependencies:
@@ -9183,6 +9146,8 @@ snapshots:
 
   tinyexec@1.3.1: {}
 
+  tinyexec@1.6.0: {}
+
   tinyglobby@0.2.17:
     dependencies:
       fdir: 6.5.0(picomatch@4.0.7)
@@ -9388,7 +9353,7 @@ snapshots:
   vitest-monocart-coverage@5.0.0(@vitest/browser@5.1.2)(vitest@5.1.2):
     dependencies:
       '@vitest/coverage-v8': 5.1.2(@vitest/browser@5.1.2)(vitest@5.1.2)
-      monocart-coverage-reports: 3.3.2
+      monocart-coverage-reports: 3.3.3
     transitivePeerDependencies:
       - '@vitest/browser'
       - bufferutil
@@ -9576,8 +9541,6 @@ snapshots:
   ws@8.18.3: {}
 
   ws@8.22.0: {}
-
-  ws@8.23.0: {}
 
   ws@8.23.4: {}
 
